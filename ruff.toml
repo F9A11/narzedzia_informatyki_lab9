@@ -1,0 +1,15 @@
+line-length = 100
+exclude = [".venv", "venv", "__pycache__"]
+
+[lint]
+select = ["ALL"]
+ignore = [
+    "D",       
+    "T201",    
+    "S101",    
+    "ANN",     
+    "PLR2004", 
+    "INP001",  
+    "COM812",  
+    "ISC001",  
+]

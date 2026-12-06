@@ -1,4 +1,16 @@
 venv/
+.venv/
+env/
 __pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
 .coverage
 htmlcov/
+.ruff_cache/
+.mypy_cache/
+.pylint.d/
+tmp_summary.txt
+summary.txt
+.DS_Store
+Thumbs.db
